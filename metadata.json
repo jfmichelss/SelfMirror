@@ -1,0 +1,8 @@
+{
+  "name": "SelfMirror: Future You",
+  "description": "An AI-powered personality mirror that learns from your daily reflections to simulate your future self, providing advice based on your own values and history.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
